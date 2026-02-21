@@ -1,0 +1,73 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db93a589d991dce4da58a9dbe8aee0b5, type: 3}
+  m_Name: CardAssetConfig
+  m_EditorClassIdentifier: 
+  tileCollection:
+  - tileId: 1
+    faceSprite: {fileID: 21300000, guid: 7255c5c8f342487489b2f8b45871f544, type: 3}
+  - tileId: 2
+    faceSprite: {fileID: 21300000, guid: 90666266e36bf0742813dd3dc3193315, type: 3}
+  - tileId: 3
+    faceSprite: {fileID: 21300000, guid: 40bb000e7fd29094d9bc51c5373cbf60, type: 3}
+  - tileId: 4
+    faceSprite: {fileID: 21300000, guid: fa11906ff7a436846ac8ab8dee8afade, type: 3}
+  - tileId: 5
+    faceSprite: {fileID: 21300000, guid: 156330a1849656844bd3d5f0311c6f8d, type: 3}
+  - tileId: 6
+    faceSprite: {fileID: 21300000, guid: ee27a665d0dcebd4f9f9220f8423211b, type: 3}
+  - tileId: 7
+    faceSprite: {fileID: 21300000, guid: 68a69c5b709295c4d949b29fe5d72159, type: 3}
+  - tileId: 8
+    faceSprite: {fileID: 21300000, guid: 23a497b14a2fa564a83f68205cf7642d, type: 3}
+  - tileId: 9
+    faceSprite: {fileID: 21300000, guid: ba6f3e6e1fe344f49b6b6728eb4d46a7, type: 3}
+  - tileId: 10
+    faceSprite: {fileID: 21300000, guid: c8554c7b342467e4f846c2484de04c77, type: 3}
+  - tileId: 11
+    faceSprite: {fileID: 21300000, guid: 8d73fc8cdc606f44bbcd2bc80d5f76d6, type: 3}
+  - tileId: 12
+    faceSprite: {fileID: 21300000, guid: 1756de90be05e77489fd476232ad8e65, type: 3}
+  - tileId: 13
+    faceSprite: {fileID: 21300000, guid: 33d594337916a5a45a5ecbec5e90daf0, type: 3}
+  - tileId: 14
+    faceSprite: {fileID: 21300000, guid: 82d6029e45b525341ac6c0fa70022289, type: 3}
+  - tileId: 15
+    faceSprite: {fileID: 21300000, guid: 581a7018aa7e0cc449d26ea7ba5c68ae, type: 3}
+  - tileId: 16
+    faceSprite: {fileID: 21300000, guid: 936da86d113d4e8408bda1c0ad1948d0, type: 3}
+  - tileId: 17
+    faceSprite: {fileID: 21300000, guid: 07a5da6b7637dd74483b16673bb72462, type: 3}
+  - tileId: 18
+    faceSprite: {fileID: 21300000, guid: 96d5236b96933c34b991c2c27ab2a8f0, type: 3}
+  - tileId: 19
+    faceSprite: {fileID: 21300000, guid: 1805ae8f3d7cd8f43b32f68e38311a72, type: 3}
+  - tileId: 20
+    faceSprite: {fileID: 21300000, guid: 5ff8b14cd6d76ac4091621865caf9770, type: 3}
+  - tileId: 21
+    faceSprite: {fileID: 21300000, guid: 120a160f250fe384584f4ebce13d3554, type: 3}
+  - tileId: 22
+    faceSprite: {fileID: 21300000, guid: eef50b7453abf254eba00232b05599c9, type: 3}
+  - tileId: 23
+    faceSprite: {fileID: 21300000, guid: b8b33fd1bba8e824488d5d04b2186236, type: 3}
+  - tileId: 24
+    faceSprite: {fileID: 21300000, guid: 6f0e100845ee22246846e6b1299b6d58, type: 3}
+  - tileId: 25
+    faceSprite: {fileID: 21300000, guid: 64c71f0797c91564da761a069e21a172, type: 3}
+  - tileId: 26
+    faceSprite: {fileID: 21300000, guid: afcdb896c14d1d24e8377019a2cddb2e, type: 3}
+  - tileId: 27
+    faceSprite: {fileID: 21300000, guid: d01f7b03bedcd58488c6de7d82dae3e9, type: 3}
+  - tileId: 28
+    faceSprite: {fileID: 21300000, guid: c09e8116df0f4d74ca07cec48afc5684, type: 3}
+  - tileId: 29
+    faceSprite: {fileID: 21300000, guid: 350b8df3474ca10479a1fa3263a4033c, type: 3}
